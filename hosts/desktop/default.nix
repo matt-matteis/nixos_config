@@ -9,6 +9,7 @@
     ../../modules/system/locale.nix
     ../../modules/system/networking.nix
     ../../modules/system/power.nix
+    ../../modules/system/virtualisation.nix
 
     ../../modules/hardware/firmware.nix
     ../../modules/hardware/nvidia.nix

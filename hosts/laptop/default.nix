@@ -19,6 +19,7 @@
     ../../modules/programs/shell.nix
     ../../modules/programs/cli-tools.nix
     ../../modules/programs/dev.nix
+    ../../modules/programs/nix-ld.nix
     ../../modules/programs/misc.nix
 
     ../../modules/users/lab.nix

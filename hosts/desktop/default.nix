@@ -23,10 +23,12 @@
     ../../modules/programs/gaming.nix
     ../../modules/programs/cli-tools.nix
     ../../modules/programs/dev.nix
+    ../../modules/programs/nix-ld.nix
     ../../modules/programs/misc.nix
     ../../modules/programs/cooling.nix
 
     ../../modules/users/lab.nix
+    ../../modules/users/darling.nix
   ];
 
   networking.hostName = "desktop";
